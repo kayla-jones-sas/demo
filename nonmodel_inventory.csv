@@ -1,0 +1,3 @@
+external_id,name,description,risk_rating,status
+NM-1001,Credit Risk Assessment,Evaluates credit exposure,High,Active
+NM-1002,Liquidity Monitoring,Tracks liquidity exposure,Medium,Active
